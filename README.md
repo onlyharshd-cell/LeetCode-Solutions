@@ -5,3 +5,4 @@ Automatically synced via **LeetCode Sync Pro**.
 | # | Problem | Difficulty | Time | Space | Language |
 |---|---|---|---|---|---|
 | 263 | [Ugly Number](./problems/0263-ugly-number) | Easy | `Not specified` | `O(1)` | cpp |
+| 1295 | [Find Numbers with Even Number of Digits](./problems/1295-find-numbers-with-even-number-of-digits) | Easy | `O(nd)` | `O(1)` | cpp |
