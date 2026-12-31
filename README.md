@@ -9,3 +9,4 @@ Automatically synced via **LeetCode Sync Pro**.
 | 2053 | [Kth Distinct String in an Array](./problems/2053-kth-distinct-string-in-an-array) | Easy | `O(n)` | `O(n)` | cpp |
 | 1791 | [Find Center of Star Graph](./problems/1791-find-center-of-star-graph) | Easy | `O(1)` | `O(1)` | cpp |
 | 14 | [Longest Common Prefix](./problems/0014-longest-common-prefix) | Easy | `O(nm)` | `O(m)` | cpp |
+| 231 | [Power of Two](./problems/0231-power-of-two) | Easy | `O(log N)` | `O(1)` | cpp |
