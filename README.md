@@ -11,3 +11,4 @@ Automatically synced via **LeetCode Sync Pro**.
 | 14 | [Longest Common Prefix](./problems/0014-longest-common-prefix) | Easy | `O(nm)` | `O(m)` | cpp |
 | 231 | [Power of Two](./problems/0231-power-of-two) | Easy | `O(log N)` | `O(1)` | cpp |
 | 202 | [Happy Number](./problems/0202-happy-number) | Easy | `O(nd)` | `O(n)` | cpp |
+| 278 | [First Bad Version](./problems/0278-first-bad-version) | Easy | `O(logn)` | `O(1)` | cpp |
